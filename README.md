@@ -69,6 +69,7 @@ A curated list of awesome services, solutions and resources for serverless / nob
 * [ops](https://ops.city) - A free open source tool that allows anyone to build, run and deploy normal linux applications as unikernels.
 * [codehooks.io](https://codehooks.io) - A modern, lightweight serverless backend platform tailored for building data-powered APIs fast using JavaScript/TypeScript and NoSQL. Free plan.
 * [HyperAgency](https://github.com/vuics/h9y) - Serverless agentic AI operating system (h9y.ai). Open-source, self-hosted/cloud, omni-channel, decentralized, extensible.
+* [Ulabase](https://ulabase.com) - Managed MongoDB backend with REST, GraphQL and MCP APIs, user sign-up and login, files, change streams and semantic search. Free plan without a card.
 
 ## Hosting and code execution in the cloud
 
