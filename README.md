@@ -192,6 +192,7 @@ A curated list of awesome services, solutions and resources for serverless / nob
 * [AWS IoT Button logger to git](https://github.com/kachkaev/aws-iot-button-logger-to-git/) - A simple and customisable AWS Lambda function that logs events from IoT devices into a git repository of your choice.
 * [AWS Xray](https://aws.amazon.com/xray/) - Analyze and debug production, distributed applications.
 * [Axiom](https://axiom.co/) - Serverless first logging with a generous free tier.
+* [Cloudflare Network Status MCP](https://github.com/theluckystrike/cloudflare-network-status-mcp) - Zero-key Model Context Protocol server on Cloudflare Workers for live edge network status, PoP health, and core service incidents.
 * [Dashbird](https://www.dashbird.io) - Performance Tracking and Error Alerting for serverless applications.
 * [functionmetric](https://functionmetric.com) - Unlimited AWS Lambda monitoring via a self hosted CloudFormation template. All metrics and logs remain in your own AWS account.
 * [New Relic](https://newrelic.com/products/serverless-aws-lambda) - Monitor, visualize, troubleshoot, and alert on all your AWS Lambda functions.
