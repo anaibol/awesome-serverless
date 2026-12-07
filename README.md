@@ -230,6 +230,7 @@ A curated list of awesome services, solutions and resources for serverless / nob
 * [Stripe Lambda function](https://github.com/TaylorBriggs/stripe-lambda) - A Lambda function for charging cards with Stripe.
 * [GCF-Stripe](https://github.com/rldaulton/GCF-Stripe) - serverless use of Stripe over Google Cloud Functions.
 * [Stripe Azure function](https://github.com/sdras/sample-stripe-handler) - An Azure Function that uses the Stripe api for a checkout process in a Vue application
+* [cf-x402-mcp](https://github.com/xgbtxy/cf-x402-mcp) - Open-source Cloudflare Workers serverless MCP server implementing HTTP 402 (x402 v2 Base-USDC) pay-per-call metering without API keys or accounts.
 
 ## eCommerce
 
