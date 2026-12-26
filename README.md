@@ -184,6 +184,7 @@ A curated list of awesome services, solutions and resources for serverless / nob
 
 ## Cost calculators
 
+* [NoctHost LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Free browser-based VRAM, RAM, and GPU sizing calculator for local and cloud LLM deployments.
 * [serverlesscalc](http://serverlesscalc.com) - Calculating cost for AWS Lambda, Azure Functions, Google Cloud Functions, and IBM Cloud Functions.
 * [servers.lol](https://servers.lol) - calculator to decide Lambda vs EC2.
 
