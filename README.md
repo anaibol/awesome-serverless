@@ -356,6 +356,7 @@ A curated list of awesome services, solutions and resources for serverless / nob
 * [Mutton](https://github.com/hmngwy/mutton) - A Python shim library for better AWS Lambda Handlers
 * [Serverless Permission Policy Generator](https://github.com/Open-SL/serverless-permission-generator) - An Online Application to generate AWS IAM permissions required for deploying a Serverless stack.
 * [DynamoDB Onetable](https://www.npmjs.com/package/dynamodb-onetable) - DynamoDB access library for single-table designs using NodeJS.
+* [DynoStudio](https://dynostudio.dev) - Native desktop DynamoDB studio for macOS and Linux with visual modeling, deterministic schema inference, extended PartiQL (multi-key GSIs, joins, aggregates, S3 Tables, and OpenSearch) with pre-run Query vs Scan previews, CloudWatch metrics, read-only stage locks, and a local MCP gateway.
 
 ## Related articles
 
